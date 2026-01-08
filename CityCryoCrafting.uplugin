@@ -1,0 +1,18 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "5B2280BF42D3780A0D4A1BA761B7BA0C",
+	"FriendlyName": "Sanctuary Cryo Crafting",
+	"Description": "Allows Cryopods and Cryofridges to be crafted at Sanctuary City Terminals&cf_ugcID=1168822",
+	"Category": "UGC",
+	"CreatedBy": "",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "https://legacy.curseforge.com/ark-survival-ascended/mods/sanctuary-cryo-crafting",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"ExplicitlyLoaded": true
+}
